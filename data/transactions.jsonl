@@ -1,0 +1,7 @@
+{"date": "2026-12-23", "type": "expense", "category": "book", "amount": 20000, "memo": "디자인싱킹 도서 구입", "tags": ["독서", "자기계발"], "id": "f513851c1dd445d3af63ed7b09532ac6"}
+{"date": "2026-12-19", "type": "income", "category": "allowance", "amount": 500000, "memo": "12월용돈", "tags": ["월별용돈"], "id": "709e23031b9c46d193777e4cb22cc54e"}
+{"date": "2026-12-24", "type": "expense", "category": "book", "amount": 25000, "memo": "디자인싱킹 도서", "tags": ["독서"], "id": "3d9fe8c13b324dc699279d47dc900139"}
+{"date": "2026-12-24", "type": "expense", "category": "stationery", "amount": 15000, "memo": "다이어리 리필", "tags": ["문구"], "id": "2404d87cbae647b9bbd86de0e30319d5"}
+{"date": "2026-12-24", "type": "expense", "category": "culture", "amount": 10000, "memo": "미술관 관람", "tags": ["전시"], "id": "5d771b34fef545ffaf8b3d828ded5a38"}
+{"date": "2026-12-24", "type": "expense", "category": "food", "amount": 12000, "memo": "점심 식사", "tags": ["일상"], "id": "997a73e1efae4b95b9f5bdfc591a082b"}
+{"date": "2026-12-25", "type": "income", "category": "allowance", "amount": 100000, "memo": "추가 용돈", "tags": ["용돈"], "id": "ae5c0ee1b7c24ec2a49990f177ac83f4"}

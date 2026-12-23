@@ -1,0 +1,6 @@
+date,type,category,amount,memo,tags
+2026-12-24,expense,book,25000,디자인싱킹 도서,독서
+2026-12-24,expense,stationery,15000,다이어리 리필,문구
+2026-12-24,expense,culture,10000,미술관 관람,전시
+2026-12-24,expense,food,12000,점심 식사,일상
+2026-12-25,income,allowance,100000,추가 용돈,용돈
