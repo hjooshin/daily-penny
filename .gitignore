@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Private data
+data/
+my_data/
+backups/
+*.jsonl
+*.csv
+*.zip
+
+# Temporary files
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
